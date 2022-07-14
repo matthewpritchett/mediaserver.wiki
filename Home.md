@@ -1,3 +1,3 @@
-Welcome to the media_server wiki!
+Welcome to the mediaserver wiki!
 
-This will hold all information for setup and maintenance of media_server.
+This will hold all information for setup and maintenance of my mediaserver.
