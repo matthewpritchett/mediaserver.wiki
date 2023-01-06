@@ -29,7 +29,7 @@ Commands to run on Media Server after Media Server Installation
 * Click Apply
 * Wait for it to work
 
-#### Cockpit-ZFS-Manager
+#### ZFS
 Do not manage Samba Shares
 Leave rest at default
 
