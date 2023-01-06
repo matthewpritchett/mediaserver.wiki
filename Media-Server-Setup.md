@@ -1,4 +1,4 @@
-## Installation
+## [Ubuntu Installation](https://github.com/matthewpritchett/mediaserver/wiki/Ubuntu-Installation)
 
 ## Post Install
 
