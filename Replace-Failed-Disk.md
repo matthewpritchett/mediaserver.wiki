@@ -10,7 +10,7 @@
 * Remove that disk, replace with new disk
 * Power server back on
 
-## Replace Failed Disk
+## Replace Disk
 
 ### Step 1
 ![Replace Failed Disk](https://user-images.githubusercontent.com/34951520/211104088-c3752d72-db90-44ca-9ff6-c8bfa6cae369.jpeg)
