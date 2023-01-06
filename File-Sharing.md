@@ -1,5 +1,3 @@
-# File Sharing
-
 ![User Management](https://user-images.githubusercontent.com/34951520/211105097-5eaa1caa-ae57-46ad-a4d3-d2e0e9f07ce0.jpeg)
 * Navigate to File Sharing
 * Click Samba
