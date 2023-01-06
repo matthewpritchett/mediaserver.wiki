@@ -37,4 +37,4 @@ Leave rest at default
 
 #### Automated Snapshots
 
-#### Apps
+#### [Apps](https://github.com/matthewpritchett/mediaserver/wiki/Apps)
