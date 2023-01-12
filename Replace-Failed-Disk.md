@@ -5,10 +5,8 @@
 * Click Status tab
 * Find the disk to replace (status likely not online)
 * Get the Product information (serial number, model, etc) 
-* Shut server down
 * Find disk that matches serial number and model
 * Remove that disk, replace with new disk
-* Power server back on
 
 ## Replace Disk
 
@@ -23,5 +21,5 @@
 ### Step 2
 ![Replace Disk](https://user-images.githubusercontent.com/34951520/211104159-11eaedd2-620e-436b-843d-8f3c72ca4984.jpeg)
 * Make sure Disks Identifier is Disk
-* Put a check in the checkbox next to the new disk you want to use
+* Put a check in the checkbox next to the new disk you want to use (verify size and type)
 * Click Replace and wait for it to finish
