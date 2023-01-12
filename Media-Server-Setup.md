@@ -1,5 +1,7 @@
 ## [Ubuntu Installation](https://github.com/matthewpritchett/mediaserver/wiki/Ubuntu-Installation)
 
+Follow instructions at link above to install Ubuntu
+
 ## Post Install
 
 Commands to run on Media Server after Media Server Installation
@@ -10,8 +12,13 @@ Commands to run on Media Server after Media Server Installation
 
 ### Script Menu
 
-1. Media Server Setup
-2. Email Notification Setup
+    Server Scripts
+    ==================
+    1) Media Server Setup
+    2) Email Setup
+    3) Quit
+
+Type 1 and hit enter and follow the prompts
 
 ### Manual Cockpit Configuration
 
