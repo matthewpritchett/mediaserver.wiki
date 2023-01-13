@@ -22,7 +22,7 @@ Type 1 and hit enter and follow the prompts
 
 ### Manual Cockpit Configuration
 
-#### Create bridge on main network
+#### Networking - create bridge network
 
 <img width="1499" alt="Screen Shot 2022-11-13 at 3 12 15 PM" src="https://user-images.githubusercontent.com/34951520/211112619-8d0c9f1e-7da6-4e41-a5a3-b53a121c5b9b.png">
 <img width="1499" alt="Screen Shot 2022-11-13 at 3 12 58 PM" src="https://user-images.githubusercontent.com/34951520/211112628-47c3bc12-0693-4f3f-9f49-f760a3536940.png">
@@ -36,15 +36,15 @@ Type 1 and hit enter and follow the prompts
 * Click Apply
 * Wait for it to work
 
-#### ZFS
+#### ZFS - set default settings
 
 <img width="1500" alt="Screen Shot 2023-01-12 at 5 59 43 PM" src="https://user-images.githubusercontent.com/34951520/212206346-0ac212df-9a14-4253-8cc3-fdfd9c6f186a.png">
 
 * Do not manage Samba Shares
 * Leave rest at default
 
-#### [File Sharing](https://github.com/matthewpritchett/mediaserver/wiki/File-Sharing)
+#### [File Sharing](https://github.com/matthewpritchett/mediaserver/wiki/File-Sharing) - setup default file shares
 
-#### Automated Snapshots
+#### Automated Snapshots - setup automated zfs snapshots
 
 #### [Apps](https://github.com/matthewpritchett/mediaserver/wiki/Apps)
