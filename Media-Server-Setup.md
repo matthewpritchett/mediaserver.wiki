@@ -37,8 +37,11 @@ Type 1 and hit enter and follow the prompts
 * Wait for it to work
 
 #### ZFS
-Do not manage Samba Shares
-Leave rest at default
+
+<img width="1500" alt="Screen Shot 2023-01-12 at 5 59 43 PM" src="https://user-images.githubusercontent.com/34951520/212206346-0ac212df-9a14-4253-8cc3-fdfd9c6f186a.png">
+
+* Do not manage Samba Shares
+* Leave rest at default
 
 #### [File Sharing](https://github.com/matthewpritchett/mediaserver/wiki/File-Sharing)
 
