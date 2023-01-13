@@ -1,3 +1,3 @@
-Welcome to the serverscripts wiki!
+Welcome to the mediaserver wiki!
 
-This will hold all information for setup and maintenance of my servers.
+This will hold all information for setup and maintenance of my media server.
