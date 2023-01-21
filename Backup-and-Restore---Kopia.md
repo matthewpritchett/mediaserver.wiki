@@ -4,6 +4,13 @@ Files are backed up nightly via Kopia to Backblaze B2 and partially to Storj.
 ## Backup
 Backups are set to ping a [healthchecks.io](https://healthchecks.io) url on every run and it should email if the backup doesn't run. 
 
+### Backblaze B2
+* text
+* image
+
+### Storj
+* text
+
 ## Restore
 
 * Download Kopia (if not already installed)
