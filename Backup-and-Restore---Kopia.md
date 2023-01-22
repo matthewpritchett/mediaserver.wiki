@@ -1,4 +1,3 @@
-# Details
 Files are backed up nightly via Kopia to Backblaze B2 and partially to Storj.
 
 ## Backup
