@@ -47,3 +47,11 @@ The root certificate is needed to be installed on devices so the `.local` domain
 * Here you should see your freshly added root certificate. 
 * To trust it, just select the certificate, click OK then Continue. 
 * Once tvOS mentions Trusted next to the certificate, you are good.
+
+## Windows
+* Double-click on the root.crt file and Windows will open the certificate. 
+* In the certificate window click on Install Certificate…
+* This will bring up the Certificate Import Wizard. Select Local Machine, then click Next
+* Allow the program to make changes to your machine.
+* Select "Place all certificates in the following store", then click Browse… Select the "Trusted Root Certification Authorities" store, click OK, then click Next. 
+* It should be installed!
