@@ -35,3 +35,5 @@ Snapshots are setup to be automatically taken on the intervals listed below.
 
 #### [vault/media/temp]
 * 1 hourly for a day
+
+## [Replace Failed Drive](https://github.com/matthewpritchett/mediaserver/wiki/Replace-Failed-Disk)
