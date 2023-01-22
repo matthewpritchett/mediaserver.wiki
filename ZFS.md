@@ -37,3 +37,6 @@ Snapshots are setup to be automatically taken on the intervals listed below.
 * 1 hourly for a day
 
 ## [Replace Failed Drive](https://github.com/matthewpritchett/mediaserver/wiki/Replace-Failed-Disk)
+
+## Scrub
+A scrub is scheduled by Ubuntu to be ran monthly and the results emailed.
