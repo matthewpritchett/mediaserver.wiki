@@ -28,4 +28,12 @@ The root certificate is needed to be installed on devices so the `.local` domain
 * Choose Certificate
 * In Downloading Certificate window, set up checkbox Trust this CA to identify websites and click OK
         
-
+## iOS
+* Click link to download and install profile
+* Click Profile Downloaded in Settings
+* Click Install
+* Enter Password
+* Click Install again
+* Go to Settings -> About -> Certificate Trust Settings
+* Click to "Enable Full Trust for Root Certificates"
+* Click Continue
