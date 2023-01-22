@@ -1,0 +1,12 @@
+## First Time Setup
+<img width="1499" alt="Screen Shot 2022-11-13 at 3 12 15 PM" src="https://user-images.githubusercontent.com/34951520/211112619-8d0c9f1e-7da6-4e41-a5a3-b53a121c5b9b.png">
+<img width="1499" alt="Screen Shot 2022-11-13 at 3 12 58 PM" src="https://user-images.githubusercontent.com/34951520/211112628-47c3bc12-0693-4f3f-9f49-f760a3536940.png">
+
+* Go to Networking
+* Click Add bridge
+
+<img width="1499" alt="Screen Shot 2022-11-13 at 3 14 04 PM" src="https://user-images.githubusercontent.com/34951520/211112803-cd5f2cb5-042c-4503-b941-b970aa74b793.png">
+
+* Select the network adapter that’s active
+* Click Apply
+* Wait for it to work
