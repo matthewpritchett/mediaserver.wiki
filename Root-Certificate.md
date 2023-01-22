@@ -37,3 +37,13 @@ The root certificate is needed to be installed on devices so the `.local` domain
 * Go to Settings -> About -> Certificate Trust Settings
 * Click to "Enable Full Trust for Root Certificates"
 * Click Continue
+
+## tvOS
+* Go to Settings > General > Privacy, select Share Apple TV Analytics and hit the PLAY button on the remote.
+* You should be in the Profiles hidden menu. From there, click on Add Profile and enter the https://github.com/matthewpritchett/mediaserver/releases/download/1.0.0/root.crt from your hosted certificate.
+* Once you are done, hit Done and the certificate should be added to your Apple TV.
+* Last but not least, you need to enable the root certificate. 
+* First, go to Settings > General > About, select the Certificate Trust Settings sub-menu and hit OK.
+* Here you should see your freshly added root certificate. 
+* To trust it, just select the certificate, click OK then Continue. 
+* Once tvOS mentions Trusted next to the certificate, you are good.
