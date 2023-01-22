@@ -4,18 +4,14 @@ All configuration data is stored in /vault/containers which is shared as contain
 All apps are updated every month and emails are sent afterward each is updated. To do a quick verification, go to https://tinystatus.local
 
 ## How to update an app
-* Go to https://cockpit.local
-* Login
-* Click Services tab
+* Go to https://cockpit.local/system/services
 * Search for the app name (should be something like docker-compose@appname.service
 * Click the docker-compose@appname.service
 * Click the ellipse, then Reload
 * Once you get the email, the app should be updated
 
 ## How to rollback an app
-* Go to https://cockpit.local
-* Login
-* Click Services tab
+* Go to https://cockpit.local/system/services
 * Search for the app name (should be something like docker-compose@appname.service
 * Click the docker-compose@appname.service
 * Click the ellipse, then Stop
