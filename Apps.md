@@ -1,5 +1,8 @@
 All configuration data is stored in /vault/containers which is shared as containers
 
+## Automatic app updates
+All apps are updated every month and emails are sent afterward each is updated. To do a quick verification, go to https://tinystatus.local
+
 ## How to update an app
 * Go to https://cockpit.local
 * Login
