@@ -15,6 +15,7 @@
 * /vault/media/application
 * /vault/media/image
 * /vault/media/video
+* /vault/containers
 * /vault/backups/timemachine
 
 ### Time Machine
