@@ -1,6 +1,7 @@
 ## First Time Setup
 * Go to https://cockpit.local/file-sharing
 * Click Samba tab
+* [Import Config](https://github.com/matthewpritchett/mediaserver/releases/download/1.0.0/cockpit-file-sharing_samba_exported_2023-01-24_15-45-31.080Z.conf)
 
 ## New/Edit Share
 * Go to https://cockpit.local/file-sharing
